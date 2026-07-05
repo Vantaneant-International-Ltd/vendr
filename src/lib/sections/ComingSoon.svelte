@@ -78,7 +78,7 @@
 		<!-- film leader -->
 		<header class="leader">
 			<span class="reel">Pre-launch</span>
-			<span class="reel">{brand.launchLabel}</span>
+			<span class="reel">When it's ready</span>
 		</header>
 
 		<!-- the ident -->

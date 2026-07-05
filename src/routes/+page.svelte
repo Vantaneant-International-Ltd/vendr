@@ -18,7 +18,7 @@
 	const meta = {
 		coming_soon: {
 			title: `${brand.name} | Coming Soon`,
-			desc: `A quieter form of retail, coming to Ireland. ${brand.launchLine}.`
+			desc: 'A quieter form of retail, coming to Ireland.'
 		},
 		maintenance: {
 			title: `${brand.name} | We'll be back shortly`,
@@ -26,7 +26,7 @@
 		},
 		live: {
 			title: `${brand.name} | ${brand.tagline}`,
-			desc: `A quieter form of retail. ${brand.launchLine}.`
+			desc: 'A quieter form of retail. Ireland.'
 		}
 	};
 	const m = $derived(meta[buildMode]); // SEO always reflects the real public state

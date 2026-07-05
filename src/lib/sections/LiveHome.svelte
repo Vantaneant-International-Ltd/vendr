@@ -10,7 +10,7 @@
 	const index = [
 		{ k: 'Approach', v: 'Irish-first' },
 		{ k: 'Placement', v: 'Workplaces & hospitality' },
-		{ k: 'Status', v: `Launching ${brand.launchLabel}` }
+		{ k: 'Status', v: 'In placement' }
 	];
 	const values = [
 		{ n: '01', h: 'Clarity', p: 'Legible at a glance. Nothing to puzzle over.' },
@@ -20,7 +20,7 @@
 	];
 	const passRows = [
 		['Status', subBrands.pass.status],
-		['Arrives', 'With launch, 2026'],
+		['Arrives', 'With launch'],
 		['Where', 'Every machine'],
 		['For', 'Returning members']
 	];
@@ -46,7 +46,7 @@
 			<span class="marker" data-reveal>Ireland <span class="bs">\</span> Est. {brand.established}</span>
 			<p class="lede" data-reveal>
 				A quieter form of retail. <span class="bs">\</span> A short, Irish-first list. Machines that
-				simply work. <span class="bs">\</span> Coming to Ireland in 2026.
+				simply work. <span class="bs">\</span> Coming to Ireland. When it's ready.
 			</p>
 		</div>
 		<div class="wrap hero-index" data-reveal>
